@@ -1,16 +1,63 @@
-# React + Vite
+# React Calculator App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="./public/preview.png" width="300"/>
+</p>
 
-Currently, two official plugins are available:
+A simple and responsive calculator built using **React + Vite**.
+It performs basic arithmetic operations with a clean UI and fast performance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* ➕ Addition
+* ➖ Subtraction
+* ✖️ Multiplication
+* ➗ Division
+* 🔄 Clear / Reset functionality
+* ⚡ Fast performance using Vite
+* 🎨 Clean and responsive UI
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Folder Structure
+
+```
+Calculator/
+│── node_modules/
+│── public/
+│   ├── preview.png
+│── src/
+│   ├── App.jsx
+│   ├── index.css
+│   ├── main.jsx
+│
+│── .gitignore
+│── eslint.config.js
+│── index.html
+│── package-lock.json
+│── package.json
+│── README.md
+│── vite.config.js
+```
+
+---
+
+## 🛠️ Tech Stack
+
+* React.js
+* Vite
+* JavaScript (ES6)
+* CSS
+
+---
+
+## ⚙️ Installation & Setup
+
+```bash
+git clone https://github.com/your-username/calculator.git
+cd calculator
+npm install
+npm run dev
+```
